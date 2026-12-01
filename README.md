@@ -1,4 +1,6 @@
-# What-If TSF(WIT): A Benchmark for Scenario-Guided Multimodal Time Series Forecasting
+# What If TSF(WIT): A Benchmark for Scenario-Guided Multimodal Time Series Forecasting
+
+## [arXiv link](https://arxiv.org/abs/2601.08509)
 
 We provide a scenario-guided multimodal time-series forecasting benchmark in the Energy, Economy, and Politics domains. It connects numerical histories, domain knowledge, source-supported scenarios, controlled relations, and empirical matched cases through **Factual**, **Relational**, and **Grounded Comparison**. The neutral case uses the same historical time series and domain background without a future scenario and serves as the common baseline for all three comparisons.
 
@@ -68,3 +70,7 @@ See `evaluation/` for inference and evaluation code for **Directly prompted LLMs
 
 - Users provide the numerical series, relevant textual sources, and a target definition with units. WIT's reusable construction pipeline drafts the domain background and mechanism map from those sources, then supports factual scenario construction. The generated outputs should be reviewed before use.
 - See the `construction/` folder for the related code.
+
+## Previous data backup [2601.08509v1](https://arxiv.org/abs/2601.08509v1)
+
+The dataset from the previous paper version is available in `prev_data_backup/` for reference.
