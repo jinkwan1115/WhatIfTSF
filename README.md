@@ -1,6 +1,7 @@
 # What If TSF(WIT): A Benchmark for Scenario-Guided Multimodal Time Series Forecasting
 
 [arXiv link](https://arxiv.org/abs/2601.08509)
+[NeurIPS 2026 FMTS Workshop Version](openreview.net/pdf?id=A6VVm0HVGy)
 
 We provide a scenario-guided multimodal time-series forecasting benchmark in the Energy, Economy, and Politics domains. It connects numerical histories, domain knowledge, source-supported scenarios, controlled relations, and empirical matched cases through **Factual**, **Relational**, and **Grounded Comparison**. The neutral case uses the same historical time series and domain background without a future scenario and serves as the common baseline for all three comparisons.
 
