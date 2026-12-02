@@ -1,6 +1,6 @@
 # What If TSF(WIT): A Benchmark for Scenario-Guided Multimodal Time Series Forecasting
 
-[arXiv link](https://arxiv.org/abs/2601.08509)
+[arXiv Link](https://arxiv.org/abs/2601.08509)
 
 [NeurIPS 2026 FMTS Workshop Version](https://openreview.net/pdf?id=A6VVm0HVGy)
 
@@ -75,4 +75,4 @@ See `evaluation/` for inference and evaluation code for **Directly prompted LLMs
 
 ## Legacy data
 
-The dataset from the previous paper version [2601.08509v1](https://arxiv.org/abs/2601.08509v1) is available in `prev_data_backup/` for reference.
+The dataset from the previous paper version [2601.08509v1](https://arxiv.org/abs/2601.08509v1) is available in `legacy/` for reference.
